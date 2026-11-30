@@ -296,9 +296,12 @@ details .dbody{padding:0 16px 16px;font-size:.78rem;color:#4A5063}
 .btn.s:hover{border-color:var(--or);color:var(--or);transform:translateY(-2px)}
 /* 操作流程页 */
 .how{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:34px;align-items:center}
-.how .mock{background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 22px 50px rgba(21,23,28,.12);display:flex;flex-direction:column;align-items:center;justify-content:center}
-.how .mock img{width:min(300px,100%);height:auto;display:block;border-radius:18px}
-.how .mock figcaption{font-size:.72rem;color:var(--mut);margin-top:10px;text-align:center}
+.how .mock{margin:0;background:transparent;border:0;box-shadow:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.how .mock img{width:min(310px,100%);height:auto;display:block;border-radius:30px;filter:drop-shadow(0 24px 42px rgba(21,23,28,.24))}
+.how .mock figcaption{font-size:.72rem;color:var(--mut);margin-top:12px;text-align:center}
+.videoslot.phone.intro{margin:22px auto 0;padding:9px;border-radius:38px;background:linear-gradient(160deg,#3A3E46,#16181D)}
+.videoslot.phone.intro::before{width:90px;height:16px;top:9px;border-radius:0 0 12px 12px}
+.videoslot.phone.intro video{height:min(46vh,440px);width:auto;border-radius:30px}
 .route{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .route span{background:#fff;border:1px solid var(--line);border-left:4px solid var(--or);border-radius:12px;padding:10px 14px;font-size:.78rem;font-weight:800;color:#7A4A20}
 .steps{list-style:none;display:flex;flex-direction:column;gap:12px}
@@ -450,6 +453,9 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <div class="route rv">
     <span>① 逛闲置</span><span>② 看详情 · 下单</span><span>③ 发布上架</span><span>④ 站内聊天 · 校内面交</span><span>⑤ 我的订单</span>
   </div>
+  <div class="videoslot phone intro rv">
+    <video controls autoplay muted loop playsinline preload="metadata" src="assets/demo/1.mp4"></video>
+  </div>
 </div></section>
 
 <!-- 02 首页逛闲置 -->
@@ -474,7 +480,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>看商品详情，<span class="g">聊好就下单</span></h2>
   <p class="lede">从商品页判断值不值，再决定收藏、联系卖家还是直接下单。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/pm-5.png" alt="闲鹅商品详情页：价格、成色、发布时间、收藏、联系卖家与立即下单按钮"><figcaption>商品详情 · 看信息 / 收藏 / 联系卖家 / 下单</figcaption></figure>
+    <figure class="mock"><img src="assets/app/screen-order-confirm.png" alt="闲鹅确认下单弹窗：自提面交、食堂取货、合计价格与确认下单按钮"><figcaption>确认下单 · 自提面交 / 食堂</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>先看关键信息</b><p>价格、成色、发布时间、交易方式都写在图片下面；往上滑看实拍图，确认物品状态。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>喜欢就收藏</b><p>点左下角「收藏」，回头在「我的 → 收藏」里能直接找到，不用再翻首页。</p></div></li>
@@ -490,7 +496,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>发布闲置：<span class="g">拍张照就挂出去</span></h2>
   <p class="lede">从底部中间的「＋」进入发布页，四步把东西挂上首页。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/pm-4.png" alt="闲鹅发布闲置页：出闲置/收闲置、上传照片、AI识别、价格库存成色与议价设置"><figcaption>发布闲置 · 类型 / AI 识别 / 价格库存</figcaption></figure>
+    <figure class="mock"><img src="assets/app/screen-ai-publish.png" alt="闲鹅发布闲置页：出闲置、上传照片、AI识别自动生成描述、闲赚推荐价、库存与成色"><figcaption>发布闲置 · AI 识别自动生成描述</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>选出售 / 求购</b><p>先点「出闲置（卖东西）」或「收闲置（求购）」，决定这条帖子是卖还是收。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>上传照片，AI 自动生成描述</b><p>拍照或从相册选图，AI 自动识别物品并生成标题和描述，不满意可以手动改。</p></div></li>
@@ -521,7 +527,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>我的：<span class="g">交易数据一眼看清</span></h2>
   <p class="lede">底部「我的」进入，订单、收藏、浏览记录和交易数据都集中在这里。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/pm-2.png" alt="闲鹅我的页面：发布/卖出/买入数据、我的订单、收藏、浏览记录与底部导航"><figcaption>我的 · 数据 / 订单 / 收藏 / 浏览记录</figcaption></figure>
+    <figure class="mock"><img src="assets/app/screen-order-progress.png" alt="闲鹅订单详情页：已下单、担保交易中、自提面交地点与四步交易进度"><figcaption>我的订单 · 担保交易 / 面交进度</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>看顶部数据</b><p>发布、卖出、买入件数直接显示，知道自己挂了多少、成交多少。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>我的订单</b><p>点进去看进行中的订单和交易状态，跟着流程完成面交。</p></div></li>
