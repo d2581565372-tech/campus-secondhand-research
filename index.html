@@ -299,6 +299,9 @@ details .dbody{padding:0 16px 16px;font-size:.78rem;color:#4A5063}
 .how .mock{margin:0;background:transparent;border:0;box-shadow:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .how .mock img{width:min(310px,100%);height:auto;display:block;border-radius:30px;filter:drop-shadow(0 24px 42px rgba(21,23,28,.24))}
 .how .mock figcaption{font-size:.72rem;color:var(--mut);margin-top:12px;text-align:center}
+.how .mock.duo{position:relative}
+.how .mock.duo img.main{width:min(290px,92%)}
+.how .mock.duo img.sub{position:absolute;right:-14px;bottom:36px;width:43%;border:4px solid #fff;border-radius:24px;box-shadow:0 16px 34px rgba(21,23,28,.26)}
 .videoslot.phone.intro{margin:22px auto 0;padding:9px;border-radius:38px;background:linear-gradient(160deg,#3A3E46,#16181D)}
 .videoslot.phone.intro::before{width:90px;height:16px;top:9px;border-radius:0 0 12px 12px}
 .videoslot.phone.intro video{height:min(64vh,616px);width:auto;border-radius:30px}
@@ -413,7 +416,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
 
 <nav><div class="wrap">
   <span class="lg"><img class="lgico" src="assets/design/app-icon.jpg" alt="闲鹅图标">闲鹅</span>
-  <a href="#" data-goto="0">封面</a><a href="#" data-goto="1">背景</a><a href="#" data-goto="2">逛闲置</a><a href="#" data-goto="3">看详情</a><a href="#" data-goto="4">发闲置</a><a href="#" data-goto="5">消息</a><a href="#" data-goto="6">我的</a><a href="#" data-goto="7">结尾</a>
+  <a href="#" data-goto="0">封面</a><a href="#" data-goto="1">背景</a><a href="#" data-goto="2">逛闲置</a><a href="#" data-goto="3">看详情</a><a href="#" data-goto="4">下单</a><a href="#" data-goto="5">发闲置</a><a href="#" data-goto="6">消息</a><a href="#" data-goto="7">我的</a><a href="#" data-goto="8">结尾</a>
   <a class="cta" href="https://quanbo1.github.io/campus-trade-ui-app/?v=2" target="_blank">在线体验 →</a>
 </div></nav>
 
@@ -483,7 +486,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>看商品详情，<span class="g">聊好就下单</span></h2>
   <p class="lede">从商品页判断值不值，再决定收藏、联系卖家还是直接下单。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/screen-order-confirm.png" alt="闲鹅确认下单弹窗：自提面交、食堂取货、合计价格与确认下单按钮"><figcaption>确认下单 · 自提面交 / 食堂</figcaption></figure>
+    <figure class="mock"><img src="assets/app/pm-5.png" alt="闲鹅商品详情页：价格、成色、发布时间、收藏、联系卖家与立即下单按钮"><figcaption>商品详情 · 看信息 / 收藏 / 联系卖家 / 下单</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>先看关键信息</b><p>价格、成色、发布时间、交易方式都写在图片下面；往上滑看实拍图，确认物品状态。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>喜欢就收藏</b><p>点左下角「收藏」，回头在「我的 → 收藏」里能直接找到，不用再翻首页。</p></div></li>
@@ -493,9 +496,25 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   </div>
 </div></section>
 
-<!-- 04 发布闲置 -->
+<!-- 04 确认下单 -->
+<section id="checkout" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">04 · 买家操作 · 下单</div>
+  <h2>确认下单：<span class="g">自提面交，价格清楚</span></h2>
+  <p class="lede">谈妥后弹出确认面板，核对价格和取货方式，再点确认下单。</p>
+  <div class="how rv">
+    <figure class="mock"><img src="assets/app/screen-order-confirm.png" alt="闲鹅确认下单弹窗：自提面交、食堂取货、合计价格与确认下单按钮"><figcaption>确认下单 · 自提面交 / 食堂</figcaption></figure>
+    <ol class="steps">
+      <li class="step"><span class="no">1</span><div><b>核对商品与价格</b><p>确认教材的成色、价格和「实收库存 1 件」，避免买错。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>选校内交付方式</b><p>默认「自提面交」，在食堂等校内地点当面验货；也可选送货上门。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>看清合计金额</b><p>商品价格加配送费直接显示在「合计」，校内自提没有额外手续费。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>点「确认下单」</b><p>订单生成后，在「我的订单」里就能跟着交易进度走。</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 05 发布闲置 -->
 <section id="publish" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">04 · 卖家操作 · 卖</div>
+  <div class="kick">05 · 卖家操作 · 卖</div>
   <h2>发布闲置：<span class="g">拍张照就挂出去</span></h2>
   <p class="lede">从底部中间的「＋」进入发布页，四步把东西挂上首页。</p>
   <div class="how rv">
@@ -509,9 +528,9 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   </div>
 </div></section>
 
-<!-- 05 消息聊天 -->
+<!-- 06 消息聊天 -->
 <section id="chat" class="slide"><div class="wrap">
-  <div class="kick">05 · 买卖双方 · 聊</div>
+  <div class="kick">06 · 买卖双方 · 聊</div>
   <h2>消息聊天：<span class="g">校内聊，校内约</span></h2>
   <p class="lede">买卖双方不用跳到别的软件，在 App 里就能把交易地点定下来。</p>
   <div class="how rv">
@@ -524,9 +543,9 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   </div>
 </div></section>
 
-<!-- 06 个人中心 -->
+<!-- 07 个人中心 -->
 <section id="me" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">06 · 个人中心 · 管</div>
+  <div class="kick">07 · 个人中心 · 管</div>
   <h2>我的：<span class="g">交易数据一眼看清</span></h2>
   <p class="lede">底部「我的」进入，订单、收藏、浏览记录和交易数据都集中在这里。</p>
   <div class="how rv">
@@ -540,10 +559,10 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   </div>
 </div></section>
 
-<!-- 07 结尾 -->
+<!-- 08 结尾 -->
 <section id="end" class="slide dark"><div class="wrap">
   <div class="end rv">
-    <div class="kick">07 · 闲鹅</div>
+    <div class="kick">08 · 闲鹅</div>
     <div class="ps">
       <div class="k2">WHY XIAN'E</div>
       <h3>闲鹅让校园闲置从「堆在宿舍」变成「同学手里正在用的东西」——逛、买、卖、聊，都在同一个校内平台里完成。</h3>
@@ -553,7 +572,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
 </div></section>
 
 <div class="pptbar">
-  <span class="pn" id="pp-num">1 / 8</span>
+  <span class="pn" id="pp-num">1 / 9</span>
   <span class="dots" id="pp-dots"></span>
 </div>
 <span class="pp-hint">点击页面翻页 · ← → ↑ ↓ / 空格 / 滑动</span>
