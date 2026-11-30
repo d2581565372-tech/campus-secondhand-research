@@ -294,6 +294,27 @@ details .dbody{padding:0 16px 16px;font-size:.78rem;color:#4A5063}
 .btn.p:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(240,140,61,.35)}
 .btn.s{background:#fff;border:1px solid var(--line);color:var(--ink)}
 .btn.s:hover{border-color:var(--or);color:var(--or);transform:translateY(-2px)}
+/* 操作流程页 */
+.how{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:34px;align-items:center}
+.how .mock{background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 22px 50px rgba(21,23,28,.12);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.how .mock img{width:min(300px,100%);height:auto;display:block;border-radius:18px}
+.how .mock figcaption{font-size:.72rem;color:var(--mut);margin-top:10px;text-align:center}
+.route{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.route span{background:#fff;border:1px solid var(--line);border-left:4px solid var(--or);border-radius:12px;padding:10px 14px;font-size:.78rem;font-weight:800;color:#7A4A20}
+.steps{list-style:none;display:flex;flex-direction:column;gap:12px}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;box-shadow:0 10px 26px rgba(21,23,28,.05)}
+.step .no{flex:none;width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,#F6A05C,var(--or));color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.8rem;box-shadow:0 6px 14px rgba(240,140,61,.25)}
+.step b{display:block;font-size:.92rem;margin-bottom:3px}
+.step p{font-size:.78rem;color:var(--mut);line-height:1.7}
+.step .key{background:#FFF1E6;color:#B45D1B;border-radius:6px;padding:1px 7px;font-weight:800;font-size:.72rem;margin:0 2px}
+.end{text-align:center;max-width:760px;margin:0 auto}
+.end .ps{margin-bottom:28px}
+.end .btns{justify-content:center}
+@media(max-width:860px){
+ .how{grid-template-columns:1fr}
+ .how .mock{max-width:360px;margin:0 auto}
+ .steps{gap:9px}
+}
 /* PPT 演示模式 */
 body.deck{overflow:hidden}
 nav{position:fixed;top:0;left:0;right:0}
@@ -388,7 +409,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
 
 <nav><div class="wrap">
   <span class="lg"><img class="lgico" src="assets/design/app-icon.jpg" alt="闲鹅图标">闲鹅</span>
-  <a href="#" data-goto="0">封面</a><a href="#" data-goto="1">痛点</a><a href="#" data-goto="2">市场</a><a href="#" data-goto="3">竞品</a><a href="#" data-goto="4">调研</a><a href="#" data-goto="6">问题</a><a href="#" data-goto="8">设计</a><a href="#" data-goto="10">迭代</a><a href="#" data-goto="14">演示</a><a href="#" data-goto="17">展望</a>
+  <a href="#" data-goto="0">封面</a><a href="#" data-goto="1">背景</a><a href="#" data-goto="2">逛闲置</a><a href="#" data-goto="3">看详情</a><a href="#" data-goto="4">发闲置</a><a href="#" data-goto="5">消息</a><a href="#" data-goto="6">我的</a><a href="#" data-goto="7">结尾</a>
   <a class="cta" href="https://quanbo1.github.io/campus-trade-ui-app/?v=2" target="_blank">在线体验 →</a>
 </div></nav>
 
@@ -421,358 +442,109 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   </div>
 </div></section>
 
-<!-- 01 痛点 Hero -->
-<section id="pain" class="slide"><div class="wrap">
-  <div class="hero-text rv">
-    <div class="kick">🪿 闲鹅 · 校园二手闲置平台 · 2026 · 已上线迭代中</div>
-    <h1>一切从<span class="hl">卖不出去的闲置</span>开始</h1>
-    <p class="sub">每个宿舍角落都堆着「懒得卖」的东西：教材、台灯、小家电。<b>不是不想卖，而是定价没参照、消息被刷走、和陌生人沟通太费劲。</b></p>
-  </div>
-
-  <div class="collage rv">
-    <figure class="wide"><img src="assets/hero/hero-market.jpg" alt="校园地摊实景：学生把闲置铺在地上甩卖"><figcaption>校园地摊 · 闲置甩卖现场</figcaption></figure>
-    <figure><img src="assets/hero/hero-books.jpg" alt="堆积的二手教材"><figcaption>挂了 3 周没人要的教材</figcaption></figure>
-    <figure><img src="assets/hero/hero-dorm.jpg" alt="宿舍闲置九宫格：拉筋板、化妆镜、置物架、头盔等都标价5-8块"><figcaption>宿舍闲置 · 5~8 块甩卖</figcaption></figure>
-    <figure><img src="assets/hero/hero-items.jpg" alt="桌面平铺的小物品：风扇、鸭舌帽、发夹、眼罩等带价签"><figcaption>带不出校门的小物</figcaption></figure>
-    <figure><img src="assets/hero/hero-flat.jpg" alt="平铺的大件闲置：马克笔、口风琴、球拍、麻将、素描本"><figcaption>大件闲置 · 占地方难出</figcaption></figure>
-  </div>
-
-  <div class="band rv">
-    <div class="n"><div class="v">126</div><div class="t">问卷调研</div><div class="d">线上问卷覆盖不同年级、院系</div></div>
-    <div class="n"><div class="v">13</div><div class="t">用户深度访谈</div><div class="d">围绕「最近一次交易」还原完整路径</div></div>
-    <div class="n"><div class="v">7</div><div class="t">用户测试</div><div class="d">真实上手反馈驱动迭代</div></div>
-    <div class="n"><div class="v">56</div><div class="t">产品迭代</div><div class="d">从 1.0 到 4.0 持续打磨</div></div>
-  </div>
-  <p class="foot-note">数据口径：项目组统计（问卷回收 126 份、用户测试 7 次、产品迭代 56 次）</p>
-</div></section>
-
-<!-- 02 市场机会 -->
-<section id="market" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">02 · Market</div>
-  <h2>校园二手市场：<span class="g">高频、刚需、就在楼下</span></h2>
-  <p class="lede">调研发现的三个结构性空档——大平台看不上、熟人渠道接不住，这就是闲鹅的位置。</p>
-  <div class="mkt rv">
-    <div class="mcard"><span class="ic">🧩</span><b>渠道分散，没有稳定挂帖的地方</b><p>对于同校的大学生来讲，<b>没有稳定挂收物、出物帖子的地方</b>——需求没有统一解决方案交易被切成四五段。</p></div>
-    <div class="mcard"><span class="ic">📦</span><b>最后一公里太贵太慢</b><p>几十块的旧教材走快递要 <b>6 块运费</b>、等 <b>三天</b>「今天下午顺路拿到」才是校园高频场景，大平台赢在流量，输在最后一公里。</p></div>
-    <div class="mcard"><span class="ic">🛡</span><b>交易缺安全感</b><p>二手群交易<b>没有安全保障，被骗只能自己解决</b>；App 上与陌生人交易过程不放心，<b>降低交易欲望，出物收物速度变慢</b>。</p></div>
-  </div>
-  <div class="ansbar rv">💡 <b>我们的答案：</b>建设相对规范的交易平台，提供买卖双方<b>安全感</b>，让交易帖子<b>留存</b>——没收到或者没卖出去，可以一直挂着。</div>
-  <div class="formula rv">
-    <span class="fx">🎓 校内身份认证</span><span class="eq">+</span>
-    <span class="fx">🏪 驿站自提 / 寝室代送</span><span class="eq">+</span>
-    <span class="fx">🤖 AI 识别发布</span><span class="eq">=</span>
-    <span class="fx final">闲鹅的差异化立足点</span>
-    <small>三者缺一不可：单独做其中任何一项，都撑不起完整的校园交易闭环 —— 团队讨论板收敛结论</small>
+<!-- 01 产品背景 -->
+<section id="background" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">01 · 产品背景</div>
+  <h2>把校园闲置，<span class="g">留在校内流转</span></h2>
+  <p class="lede">宿舍里堆着的教材、台灯和小家电，常常因为定价没参照、同校买家难找、沟通费劲而一直放着。闲鹅把这些环节收进一个只面向本校学生的二手平台：<span class="hl">打开就能逛，拍张照就能卖，聊两句就能约在校内见。</span></p>
+  <div class="route rv">
+    <span>① 逛闲置</span><span>② 看详情 · 下单</span><span>③ 发布上架</span><span>④ 站内聊天 · 校内面交</span><span>⑤ 我的订单</span>
   </div>
 </div></section>
 
-<!-- 03 竞品分析 -->
-<section id="rivals" class="slide"><div class="wrap">
-  <div class="kick">03 · Competitive Analysis</div>
-  <h2>三个案例，<span class="g">三段空白</span></h2>
-  <p class="lede">竞品调研结论（完整流程拆解见附录折叠）：每个案例都只解决了交易的一段。</p>
-  <div class="rivals rv">
-    <div class="rv-card">
-      <div class="lg2"><img class="mk" src="assets/logos/logo-1.png" alt="闲鱼图标"><div><b>闲鱼</b><small>直接竞品 · 综合二手平台</small></div></div>
-      <ul class="pl">
-        <li><span class="pp">✓</span>商品基数大，官方担保交易</li>
-        <li><span class="pp">✓</span>纠纷有客服介入（小法庭）</li>
-        <li><span class="mm">✗</span>用户混杂，帖子易下沉</li>
-        <li><span class="mm">✗</span>本校比价难，平台赚手续费</li>
-      </ul>
+<!-- 02 首页逛闲置 -->
+<section id="browse" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">02 · 买家操作 · 逛</div>
+  <h2>首页「闲置小市集」：<span class="g">打开就能刷</span></h2>
+  <p class="lede">进入 App 就是同学挂出来的闲置，不用翻群聊就能慢慢刷。</p>
+  <div class="how rv">
+    <figure class="mock"><img src="assets/app/pm-6.png" alt="闲鹅首页闲置小市集：搜索栏、推荐排序、分类入口、筛选按钮与商品卡片"><figcaption>首页 · 闲置小市集</figcaption></figure>
+    <ol class="steps">
+      <li class="step"><span class="no">1</span><div><b>先看顶部搜索栏</b><p>想找什么直接搜，比如「教材」「台灯」「球拍」，跳到同学挂出的对应闲置。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>再切分类和排序</b><p><span class="key">推荐</span><span class="key">最新发布</span><span class="key">热门商品</span>三种看货顺序；下面还有教材书籍、电子数码、绘画文体、服饰鞋包、宿舍好物、二次元周边等分类。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>用筛选按钮收窄范围</b><p>点右上角「筛选」，按分类 / 价格把商品卡片收窄到你想看的那几件。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>点商品卡片进详情</b><p>卡片上直接有实拍图、标题、价格和成色，看中哪件就点进去。</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 03 看商品详情并下单 -->
+<section id="detail" class="slide"><div class="wrap">
+  <div class="kick">03 · 买家操作 · 买</div>
+  <h2>看商品详情，<span class="g">聊好就下单</span></h2>
+  <p class="lede">从商品页判断值不值，再决定收藏、联系卖家还是直接下单。</p>
+  <div class="how rv">
+    <figure class="mock"><img src="assets/app/pm-5.png" alt="闲鹅商品详情页：价格、成色、发布时间、收藏、联系卖家与立即下单按钮"><figcaption>商品详情 · 看信息 / 收藏 / 联系卖家 / 下单</figcaption></figure>
+    <ol class="steps">
+      <li class="step"><span class="no">1</span><div><b>先看关键信息</b><p>价格、成色、发布时间、交易方式都写在图片下面；往上滑看实拍图，确认物品状态。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>喜欢就收藏</b><p>点左下角「收藏」，回头在「我的 → 收藏」里能直接找到，不用再翻首页。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>点「联系卖家」聊细节</b><p>进入站内消息问成色、问能不能小刀，顺便约好校内交易地点。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>谈妥后点「立即下单」</b><p>按页面提示完成下单，约定地点当面验货，再完成交易。</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 04 发布闲置 -->
+<section id="publish" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">04 · 卖家操作 · 卖</div>
+  <h2>发布闲置：<span class="g">拍张照就挂出去</span></h2>
+  <p class="lede">从底部中间的「＋」进入发布页，四步把东西挂上首页。</p>
+  <div class="how rv">
+    <figure class="mock"><img src="assets/app/pm-4.png" alt="闲鹅发布闲置页：出闲置/收闲置、上传照片、AI识别、价格库存成色与议价设置"><figcaption>发布闲置 · 类型 / AI 识别 / 价格库存</figcaption></figure>
+    <ol class="steps">
+      <li class="step"><span class="no">1</span><div><b>选出售 / 求购</b><p>先点「出闲置（卖东西）」或「收闲置（求购）」，决定这条帖子是卖还是收。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>上传照片，AI 自动生成描述</b><p>拍照或从相册选图，AI 自动识别物品并生成标题和描述，不满意可以手动改。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>填价格 / 库存 / 成色 / 议价</b><p>写清价格和库存件数，选全新 / 九成新 / 八成新 / 有瑕疵，再选接受小刀或不接受议价。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>点「发布闲置」</b><p>商品立刻进首页；卖出一件库存自动减一，减到 0 自动下架。</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 05 消息聊天 -->
+<section id="chat" class="slide"><div class="wrap">
+  <div class="kick">05 · 买卖双方 · 聊</div>
+  <h2>消息聊天：<span class="g">校内聊，校内约</span></h2>
+  <p class="lede">买卖双方不用跳到别的软件，在 App 里就能把交易地点定下来。</p>
+  <div class="how rv">
+    <figure class="mock"><img src="assets/app/pm-3.png" alt="闲鹅消息列表页：买卖双方会话按时间排列，底部导航含消息入口"><figcaption>消息列表 · 会话按时间排列</figcaption></figure>
+    <ol class="steps">
+      <li class="step"><span class="no">1</span><div><b>底部「消息」进入列表</b><p>每个会话显示对方昵称、最后一条消息和时间，未读一眼可见。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>点开会话直接聊</b><p>问成色、谈价格，发图片或表情都在这条会话里，沟通记录留得住。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>确认校内交易地点</b><p>聊好后把地点定在东门驿站、宿舍楼下等校内位置，双方按时面交。</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 06 个人中心 -->
+<section id="me" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">06 · 个人中心 · 管</div>
+  <h2>我的：<span class="g">交易数据一眼看清</span></h2>
+  <p class="lede">底部「我的」进入，订单、收藏、浏览记录和交易数据都集中在这里。</p>
+  <div class="how rv">
+    <figure class="mock"><img src="assets/app/pm-2.png" alt="闲鹅我的页面：发布/卖出/买入数据、我的订单、收藏、浏览记录与底部导航"><figcaption>我的 · 数据 / 订单 / 收藏 / 浏览记录</figcaption></figure>
+    <ol class="steps">
+      <li class="step"><span class="no">1</span><div><b>看顶部数据</b><p>发布、卖出、买入件数直接显示，知道自己挂了多少、成交多少。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>我的订单</b><p>点进去看进行中的订单和交易状态，跟着流程完成面交。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>收藏 / 浏览记录</b><p>之前点过收藏或看过的物品，从这里能快速找回来。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>其他入口</b><p>客服反馈、收款二维码、退出登录都在同一页。</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 07 结尾 -->
+<section id="end" class="slide dark"><div class="wrap">
+  <div class="end rv">
+    <div class="kick">07 · 闲鹅</div>
+    <div class="ps">
+      <div class="k2">WHY XIAN'E</div>
+      <h3>闲鹅让校园闲置从「堆在宿舍」变成「同学手里正在用的东西」——逛、买、卖、聊，都在同一个校内平台里完成。</h3>
     </div>
-    <div class="rv-card">
-      <div class="lg2"><img class="mk" src="assets/logos/logo-2.png" alt="小红书图标"><div><b>小红书</b><small>间接竞品 · 种草 + 站内交易</small></div></div>
-      <ul class="pl">
-        <li><span class="pp">✓</span>二次元、追星周边圈层曝光好</li>
-        <li><span class="pp">✓</span>有平台保障</li>
-        <li><span class="mm">✗</span>重图文包装，发布门槛高</li>
-        <li><span class="mm">✗</span>无同校分区，交易流程割裂</li>
-      </ul>
-    </div>
-    <div class="rv-card">
-      <div class="lg2"><img class="mk" src="assets/logos/logo-3.png" alt="微信图标"><div><b>微信二手群</b><small>替代方案 · 学生现在的选择</small></div></div>
-      <ul class="pl">
-        <li><span class="pp">✓</span>无手续费，同校方便</li>
-        <li><span class="pp">✓</span>当面交付，即时顺路</li>
-        <li><span class="mm">✗</span>消息几分钟被刷走，反复刷屏</li>
-        <li><span class="mm">✗</span>无分类检索、无比价、无担保</li>
-      </ul>
-    </div>
+    <div class="btns"><a class="btn p" href="https://quanbo1.github.io/campus-trade-ui-app/?v=2" target="_blank">在线体验 →</a></div>
   </div>
-  <div class="opp3 rv">
-    <div class="o"><div><b>本校专属，比价变默认能力</b><p>仅限本校学生使用 + 同校分区，历史成交价直接摆出来——大平台做不到的「本校视角」。</p></div></div>
-    <div class="o"><div><b>结构化货架取代刷屏</b><p>分类 + 推荐排序 + 长效曝光，好东西不再几分钟沉底——群聊做不到的「信息沉淀」。</p></div></div>
-    <div class="o"><div><b>顺路交付，成本归零</b><p>东门驿站自提 / 寝室点点代送，省手续费省快递——「今天下午顺路拿到」的最后一公里。</p></div></div>
-  </div>
-  <details>
-    <summary>附录 · 竞品完整流程拆解<small>来自调研板「竞品对比表」</small></summary>
-    <div class="dbody">
-      <p><b>闲鱼</b>：实名认证登录 → 发闲置（图/标题/成色/定价/配送）→ 上架等咨询议价 → 买家拍下付款 → 发货/面交 → 确认收货收款。<br>
-      <b>小红书</b>：账号登录开通售卖 → 发布图文笔记挂商品卡 → 评论/私信议价 → 站内拍下付款（平台担保）→ 快递/自提交付 → 确认收货。<br>
-      <b>微信二手群</b>：入群 → 了解群内定价 → 群内发图文 → 私聊协商 → 线下当面转账交付。</p>
-      <p style="margin-top:8px;color:var(--mut)">比较维度：目标用户 / 核心问题 / 关键流程 / 做得好 / 不足。调研记录人：丁雯静。</p>
-    </div>
-  </details>
-</div></section>
-
-<!-- 04 用户研究 -->
-<section id="research" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">04 · User Research</div>
-  <h2>问卷找现象，<span class="g">访谈找原因</span></h2>
-  <p class="lede">126 份问卷画出痛点分布，7 个深度访谈解释痛点背后「为什么」。</p>
-
-  <div class="duo2 rv">
-    <div class="rcard">
-      <h3>表层现象<span class="k">SURVEY</span><span class="n">问卷 · 126 份</span></h3>
-      <ul>
-        <li>帖子很快被刷下去，需要反复重发</li>
-        <li>难查本校同类闲置参考价，定价困难</li>
-        <li>校外无关人员过多，不敢放心交易</li>
-        <li>平台手续费 / 快递成本高</li>
-        <li>交易缺少保障，担心被骗</li>
-        <li>拼单、代取要换到别的软件，麻烦</li>
-      </ul>
-    </div>
-    <div class="rcard deep">
-      <h3>深层需求<span class="k">INTERVIEW</span><span class="n">访谈 · 7 人</span></h3>
-      <ul>
-        <li><q>「不怕功能少，最怕没人用」</q>——活跃度比功能更重要，工具其次、氛围优先</li>
-        <li><q>「希望直接空投到我家，不要省去那三天」</q>——交付速度是核心体验</li>
-        <li><q>「就跟闲鱼的小法庭一样」</q>——要规则与兜底，而不是更多功能</li>
-        <li><q>「卖家一问三不知，默认不靠谱」</q>——信任来自信息透明，而非身份宣传</li>
-      </ul>
-    </div>
-  </div>
-</div></section>
-
-<section class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">04 · User Research</div>
-  <h2>用户画像 · <span class="g">典型用户 POV</span> <span style="font-size:.66rem;color:var(--mut);font-weight:500">（买卖二手物品的小陈 · 20 岁 · 在校大学生）</span></h2>
-  <div class="persona rv">
-    <div class="pcard-l">
-      <img src="assets/design/persona-meme.png" alt="小陈常用的表情包：我到底换个什么手机才可以收到你的消息">
-      <p class="who">买卖二手物品的小陈</p>
-      <p class="meta">化名 · 大学 · 连锁</p>
-      <p class="meta">一句话 · 想要迅速买卖二手物品的人</p>
-      <p class="quote">「对方回消息太慢，<br>等得人特别烦躁！」</p>
-      <p class="src">代表性原话 · P2 E01 · P01</p>
-    </div>
-    <div class="pgrid">
-      <div class="pcell"><b>目标 · 他想要的</b><p>希望卖东西沟通更有效率</p><span class="tag">E01 · P01</span></div>
-      <div class="pcell"><b>痛点 · 他烦的</b><p>消息一发就石沉大海，商品标记不及时，没卖出的还得反复查询</p><span class="tag">E05 · P02</span></div>
-      <div class="pcell"><b>行为 · 他常做的</b><p>常刷闲鱼、小红书等平台比价，留意同款二手书的行情</p><span class="tag">P4 · P3</span></div>
-      <div class="pcell"><b>动机 · 他在乎的</b><p>希望点击视频观看，物品 360° 展示，靠真实影像建立信任</p><span class="tag">E05 · P04</span></div>
-      <div class="pcell"><b>场景 · 何时何地</b><p>买卖二手物品时，在二手群</p><span class="tag">P1</span></div>
-      <div class="pcell"><b>需要 · 他需要的</b><p>对新平台不敢轻易用，害怕没人气</p><span class="tag">P1 · P4</span></div>
-    </div>
-  </div>
-  <div class="emoline rv">
-    <svg viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="用户旅程情绪曲线折线图">
-      <defs>
-        <linearGradient id="emoFill" x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stop-color="#F08C3D" stop-opacity=".22"/><stop offset="1" stop-color="#F08C3D" stop-opacity="0"/>
-        </linearGradient>
-      </defs>
-      <polygon points="90,86 254,124 418,98 582,140 746,156 910,132 910,176 90,176" fill="url(#emoFill)"/>
-      <polyline points="90,86 254,124 418,98 582,140 746,156 910,132" fill="none" stroke="#F08C3D" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <g fill="#fff" stroke="#F08C3D" stroke-width="4">
-        <circle cx="90" cy="86" r="8"/><circle cx="254" cy="124" r="8"/><circle cx="418" cy="98" r="8"/>
-        <circle cx="582" cy="140" r="8" stroke="#E8452C"/><circle cx="746" cy="156" r="8" stroke="#E8452C"/><circle cx="910" cy="132" r="8" stroke="#E8452C"/>
-      </g>
-      <g font-size="26" text-anchor="middle">
-        <text x="90" y="58">😐</text><text x="254" y="98">😟</text><text x="418" y="72">😐</text>
-        <text x="582" y="116">😠</text><text x="746" y="132">😢</text><text x="910" y="108">😫</text>
-      </g>
-      <g font-size="15" font-weight="700" fill="#6A7080" text-anchor="middle">
-        <text x="90" y="196">① 找东西</text><text x="254" y="196">② 联系对方</text><text x="418" y="196">③ 沟通价格</text>
-        <text x="582" y="196">④ 付款</text><text x="746" y="196">⑤ 等待物流</text><text x="910" y="196">⑥ 收货检查</text>
-      </g>
-    </svg>
-    <p class="foot-note" style="text-align:center;margin-top:2px">情绪曲线 😐→😟→😐→😠→😢→😫：三个瓶颈（🔴）全部落在「平台管不到」的环节——这正是闲鹅要补的位置</p>
-  </div>
-
-  <h3 style="font-size:1.05rem;margin:26px 0 12px">亲和图收敛 · <span class="g">7 组主题结论</span> <span style="font-size:.66rem;color:var(--mut);font-weight:500">（25 条原话逐条编码，E01–E25）</span></h3>
-  <div class="aff7 rv">
-    <div class="acard c1"><span class="no">01</span><b>沟通回复低效率</b><p>→ 即时反馈机制</p></div>
-    <div class="acard c2"><span class="no">02</span><b>商品管理混乱，发帖麻烦</b><p>→ 集中货架统一管理</p></div>
-    <div class="acard c3"><span class="no">03</span><b>物品交易信任不足</b><p>→ 可信实物展示</p></div>
-    <div class="acard c4"><span class="no">04</span><b>定价 / 比价困难</b><p>→ 公开价格参考体系</p></div>
-    <div class="acard c5"><span class="no">05</span><b>交易缺保障</b><p>→ 交易留痕与兜底</p></div>
-    <div class="acard c6"><span class="no">06</span><b>曝光引流难</b><p>→ 长效曝光渠道</p></div>
-    <div class="acard c7"><span class="no">07</span><b>流程时间长、成本高</b><p>→ 标准化交付</p></div>
-  </div>
-  <details>
-    <summary>展开 · 亲和图原始资料与洞察总结<small>25 条原话 · 6 位受访者</small></summary>
-    <div class="dbody">
-      <p><b>洞察总结（原板）</b>：核心痛点——商品管理混乱，发布帖子麻烦；用户需求——高效率地解决闲置物品或快速找到需要的物品；设计机会——对卖家帖子做出与实际相符的要求、商品分类方便买家定位、设置市场参考价、设置售后服务。<br>
-      <b>优先级</b>：高＝沟通回复低效率 / 商品管理混乱 / 发帖麻烦；中＝定价比价困难 / 流程时间长 / 售后；低＝信任不足 / 交易缺保障。</p>
-      <p style="margin-top:8px"><b>原话样例</b>：「感觉发的消息一发就沉大海了」E03 ｜「我说我的 500 块钱，已经是最低了，他上来问我 250 卖不卖」E18 ｜「希望可以点击视频观看，物品能够 360 度展示」E09 ｜「我希望这个东西直接空投到我家」E16。<br>完整 25 条（E01–E25，受访者小陈 / 压了 / 了了 / 大黄 / 泡芙 / 章章）见归档版完整页。</p>
-    </div>
-  </details>
-</div></section>
-
-<!-- 05 问题总结 + 头脑风暴 -->
-<section id="define" class="slide dark"><div class="wrap">
-  <div class="kick">05 · Problem Statement</div>
-  <h2>重新定义问题，<span class="g">再收敛成一句</span></h2>
-  <p class="lede">调研结论收敛成一句问题定义——即闲鹅要解决的核心问题，这一页是整条故事线的转折点。</p>
-
-  <div class="pov3 two rv">
-    <div class="pov"><b>POV · 用户视角</b>大学生想出售二手闲置物品的时候遇到定价难、关注市场难——二手消息容易被刷走，买卖家双方沟通困难。</div>
-    <div class="pov hmw"><b>HMW</b>如何让校园二手物品出售更加高效？</div>
-  </div>
-
-  <div class="ps rv">
-    <div class="k2">PROBLEM STATEMENT · 问题重述</div>
-    <h3>我们可以怎样，让大学生在买卖二手闲置物品时<em>流程更高效</em>、<em>沟通更顺畅</em>、<em>售后更省心</em>？</h3>
-    <p>由 POV 便签逐步收敛而来 —— 即闲鹅的产品核心问题</p>
-  </div>
-</div></section>
-
-<section class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">05 · Brainstorm</div>
-  <h3 style="font-size:1.3rem;margin-bottom:6px">头脑风暴 · <span class="g" style="color:var(--or)">从洞察到产品的发散</span></h3>
-  <p class="foot-note" style="margin-bottom:18px">真实头脑风暴记录：成员发散想法 + AI 补充方案（数字便签 + 现场白板 A/B 两组）</p>
-  <div class="bs3 rv">
-    <figure><img src="assets/brain/bs-m1.png" alt="成员1与成员2头脑风暴数字便签"><figcaption><b>成员 1 & 2 · 数字便签</b>快捷沟通语导 / 匹配相似用户（秒回匹配秒回）/ 无人二手售卖柜 / 可视频交流买卖 / 校园地图二手漂流瓶 / 自选收货方式 / 360° 拍摄录入 3D 展示</figcaption></figure>
-    <figure><img src="assets/brain/bs-wall.jpg" alt="现场白板头脑风暴便签墙"><figcaption><b>现场白板 · A/B 两组</b>小组发散讨论的原始便签墙——从痛点追问到方案假设</figcaption></figure>
-    <figure><img src="assets/brain/bs-ai.png" alt="AI想法便签"><figcaption><b>AI 想法</b>校内闲置互助中转站：统一登记物品成色信息，交易完成前资金暂存平台，出现问题可在站点当场提交凭证快速处理</figcaption></figure>
-  </div>
-  <div class="rv" style="margin-top:6px">
-    <h4 style="font-size:.8rem;margin-bottom:10px;font-weight:900">现实参照<em style="font-style:normal;font-family:ui-monospace,monospace;font-size:.56rem;color:var(--mut);letter-spacing:.14em;margin-left:6px">BENCHMARK</em></h4>
-    <div class="bm3">
-      <div class="bm"><b>Gali</b>资金托管 + 固定点位当面验货</div>
-      <div class="bm"><b>校闲荟</b>小程序担保 + 纠纷仲裁 + VR 看货</div>
-      <div class="bm"><b>咸鱼 AI</b>拍照识别自动生成标题描述</div>
-    </div>
-  </div>
-</div></section>
-
-<!-- 06 App 页面设计 -->
-<section id="design" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">06 · App Design</div>
-  <h2>先画出来：<span class="g">手绘初稿与视觉设计</span></h2>
-  <p class="lede">两位成员的手绘线框覆盖核心页面流程，APP 图标与表情包确定品牌视觉——从纸面到 1.0。</p>
-  <div class="sk2 rv">
-    <figure><img src="assets/design/sketch-1.jpg" alt="成员1手绘线框初稿"><figcaption><b>手绘初稿 · 成员 1</b>主页（成交数·均价）/ 喜欢的偏向 / 首页推荐 / 分类 / 水彩笔商品卡 / 我的主页（回复快慢·好评率）</figcaption></figure>
-    <figure><img src="assets/design/sketch-2.png" alt="成员2手绘线框初稿"><figcaption><b>手绘初稿 · 成员 2</b>开屏图标 / 首页搜索·发布 / 详情（图片 or 视频）/ 聊天快选语 / 发布·收藏 / 客服</figcaption></figure>
-  </div>
-  <div class="vis2 rv">
-    <figure><img src="assets/design/app-icon.jpg" alt="闲鹅APP图标主视觉"><figcaption><b>APP 图标 / 主视觉</b>闲鹅 · 戴墨镜的白鹅</figcaption></figure>
-    <figure><div class="stk"><img src="assets/design/st-1.png" alt="表情包·收到"><img src="assets/design/st-2.png" alt="表情包·看看"><img src="assets/design/st-3.png" alt="表情包·靠谱"><img src="assets/design/st-4.png" alt="表情包·嗨呀"><img src="assets/design/st-5.png" alt="表情包·等你消息"><img src="assets/design/st-6.png" alt="表情包·闲置一下"><img src="assets/design/st-7.png" alt="表情包·出物啦"><img src="assets/design/st-8.png" alt="表情包·鹅"></div><figcaption><b>表情包设计</b>收到 / 看看 / 靠谱 / 嗨呀 / 等你消息 / 闲置一下 / 出物啦</figcaption></figure>
-  </div>
-</div></section>
-
-<section class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">07 · User Flow</div>
-  <h2>谁在用 · <span class="g">怎么用</span> <span style="font-size:.66rem;color:var(--mut);font-weight:500">游客 / 卖家 / 买家三类角色的完整使用流程</span></h2>
-  <p class="foot-note" style="margin-bottom:16px">买卖前：浏览首页、分类查找、搜索商品 → 买卖中：卖家编辑商品（AI 识别 + 快捷语）、买家了解商品、双方议价并确认交易地点 → 买卖后：确认订单、确认交易完成、评价交易；游客可随时编辑资料</p>
-  <div class="flowbox rv">
-    <img src="assets/flow/user-flow.png" alt="闲鹅使用流程演示：游客、卖家、买家三类角色在买卖前/中/后的完整流程图">
-  </div>
-</div></section>
-
-<!-- 07 迭代链路 -->
-<section id="iterate" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">07 · Product Evolution</div>
-  <h2>完整迭代链路：<span class="g">每一步都有依据</span></h2>
-  <p class="lede">从调研洞察到最终产品，逻辑链条闭环——评审可以沿着链条核对每一个决策的证据。</p>
-
-  <div class="chain rv">
-    <div class="cn">调研洞察<small>126 问卷 · 7 访谈</small></div>
-    <div class="cn">问题总结<small>Problem Statement</small></div>
-    <div class="cn">头脑风暴<small>4+2 条想法</small></div>
-    <div class="cn">闲鹅 1.0<small>五大模块骨架上线</small></div>
-    <div class="cn">用户测试<small>5 位用户上手</small></div>
-    <div class="cn">迭代优化<small>56 次迭代累计</small></div>
-    <div class="cn hot">闲鹅 2.0<small>AI 发布 + 驿站自提</small></div>
-    <div class="cn now">4.0<small>上线迭代中</small></div>
-  </div>
-
-  <div class="story rv">
-    <div class="sc"><span class="vtag a">1.0 · 骨架</span><b>五个入口，一条顺路</b><p>首页小市集 / 广场 / 发布 / 消息 / 我的，覆盖「逛 → 搜 → 发 → 聊 → 管」全流程。</p></div>
-    <div class="sc"><span class="vtag b">用户测试 · 7 位</span><b>真实上手暴露问题</b><p>消息页没有退路、偏好设置太复杂、图片看不清就要下单……7 次用户测试中的核心轮次，沉淀出 8 处升级点。</p></div>
-    <div class="sc"><span class="vtag c">2.0 · 升级</span><b>AI 发布 30 秒，驿站自提</b><p>AI 拍照识别生成标签与描述；东门驿站自提 / 送到楼下；偏好档案匹配相似用户。</p></div>
-  </div>
-</div></section>
-
-<section class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">07 · Product Evolution</div>
-  <h2>2.0 → 4.0 · <span class="g">四处迭代对比</span> <span style="font-size:.66rem;color:var(--mut);font-weight:500">（左：修改前 2.0 ｜ 右：修改后 4.0 · 红框标注改动位置）</span></h2>
-  <div class="pair rv">
-    <div class="pair-h"><span class="idx">01</span><b>首页 · 新增分类功能，主页增加吉祥物</b></div>
-    <div class="pair2"><img src="assets/compare/it2-home.png" alt="2.0旧版本：首页热门闲置"><img src="assets/compare/it4-home.png" alt="4.0新版本：首页分类导航与吉祥物"></div>
-    <div class="pchg"><span class="cb">新增分类功能：教材书籍 / 电子数码 / 绘画文体 / 服饰鞋包 / 宿舍好物 / 二次元周边</span><span class="cb">推荐 / 最新发布 / 热门商品 + 筛选</span><span class="cb">主页增加吉祥物</span></div>
-  </div>
-</div></section>
-
-<section class="slide"><div class="wrap">
-  <div class="pair rv">
-    <div class="pair-h"><span class="idx">02</span><b>我的页 · 优化删减，新增收款二维码保存</b></div>
-    <div class="pair2"><img src="assets/compare/it2-me.png" alt="2.0旧版本：我的页偏好档案"><img src="assets/compare/it4-me.png" alt="4.0新版本：我的页新增我的二维码"></div>
-    <div class="pchg"><span class="cb">优化删减：偏好档案等复杂设置收起</span><span class="cb">新增收款二维码保存：我的二维码入口</span><span class="cb">新增退出登录</span></div>
-  </div>
-</div></section>
-
-<section class="slide" style="background:#fff"><div class="wrap">
-  <div class="pair rv">
-    <div class="pair-h"><span class="idx">03</span><b>发布闲置 · 新增收购板块与库存设置</b></div>
-    <div class="pair2"><img src="assets/compare/it2-publish.png" alt="2.0旧版本：发布闲置页"><img src="assets/compare/it4-publish.png" alt="4.0新版本：发布类型与库存设置"></div>
-    <div class="pchg"><span class="cb">新增收购板块：发布类型分为出闲置（卖东西）/ 收闲置（求购）</span><span class="cb">增加库存设置：卖出自动减一，0 件自动下架</span></div>
-  </div>
-</div></section>
-
-<section class="slide"><div class="wrap">
-  <div class="pair rv">
-    <div class="pair-h"><span class="idx">04</span><b>订单详情 · 商品页面优化 + 交易流程梳理</b></div>
-    <div class="pair2"><img src="assets/compare/it2-order.png" alt="2.0旧版本：订单详情"><img src="assets/compare/it4-order2.png" alt="4.0新版本：商品页面优化与交易流程梳理"></div>
-    <div class="pchg"><span class="cb">优化商品页面：商品卡片直接呈现价格与成色</span><span class="cb">梳理交易流程：确认面交地点 → 现场验货 → 完成交易，地点可协商同步</span></div>
-  </div>
-</div></section>
-
-<!-- 07 产品演示 -->
-<section id="demo" class="slide"><div class="wrap">
-  <div class="kick" style="color:var(--or)">08 · Live Demo</div>
-  <h2>上手试试最终版本</h2>
-  <p class="lede">闲鹅 4.0 真实界面 + 完整使用流程 + 操作演示视频。点击「在线体验」直接试用 App。</p>
-  <div class="btns" style="margin-bottom:26px">
-    <a class="btn p" href="https://quanbo1.github.io/campus-trade-ui-app/?v=2" target="_blank">🎮 在线体验 App</a>
-    <a class="btn s" href="https://quanbo1.github.io/campus-secondhand-research-v5/" target="_blank">📺 操作录屏 / 历史版本归档</a>
-  </div>
-
-  <h3 style="font-size:1.05rem;margin-bottom:6px">闲鹅 4.0 · <span class="g">真实界面</span></h3>
-  <p class="foot-note" style="margin-bottom:22px">上线版本实际界面 —— 启动页 / 首页小市集 / 发布闲置</p>
-  <div class="shots rv">
-    <figure><img src="assets/app/screen-boot.png" alt="闲鹅启动页：让闲置在校园里流动起来"><figcaption><b>启动页</b>「让闲置在校园里流动起来」</figcaption></figure>
-    <figure><img src="assets/app/screen-home.png" alt="闲鹅首页·闲置小市集：推荐排序、分类筛选、商品卡片"><figcaption><b>首页 · 闲置小市集</b>推荐 / 最新 / 热门排序 + 分类筛选，商品卡片直接呈现</figcaption></figure>
-    <figure><img src="assets/app/screen-publish.png" alt="闲鹅发布闲置页：出闲置/收闲置、AI识别、库存管理、成色与议价设置"><figcaption><b>发布 · AI 识别</b>出/收闲置分类 + AI 识别 + 库存自动管理，30 秒发布</figcaption></figure>
-  </div>
-</div></section>
-
-<section class="slide"><div class="wrap">
-  <h3 style="font-size:1.05rem;margin-bottom:14px">产品演示视频</h3>
-  <div class="videoslot phone rv">
-    <video controls autoplay muted loop playsinline preload="auto" src="assets/demo/demo.mp4" onerror="this.style.display='none';document.getElementById('vph').style.display='flex'"></video>
-    <div class="vph" id="vph"><span class="ic">▶</span><b>演示视频 · 待上传</b><small>把视频文件放到 assets/demo/demo.mp4 即自动在此播放</small></div>
-  </div>
-</div></section>
-
-<!-- 08 下一步 -->
-<section id="next" class="slide"><div class="wrap">
-  <div class="kick">09 · What's Next</div>
-  <h2>下一程：<span class="g">信任、担保与更聪明的发布</span></h2>
-  <p class="lede">调研里出现频率最高、还没做完的事，已排进 3.1 清单。</p>
-  <div class="next3 rv">
-    <div class="nc"><span class="t2">NEXT 01 · 假设①</span><b>寝室点点跑腿代送</b><p>校内代取快递互助 + 寝室点点配送：回应「空投到家」的期待，把拿到货的时间压到最短。</p></div>
-    <div class="nc"><span class="t2">NEXT 02 · 假设②</span><b>历史成交价参考定价</b><p>发布闲置时自动展示本校同类商品历史成交价——问卷标注的核心卖点。</p></div>
-    <div class="nc"><span class="t2">NEXT 03</span><b>校内信用与担保</b><p>学号轻认证 + 资金托管担保交易（参考 Gali 模式），交易有规则约束。</p></div>
-  </div>
-  <p class="foot-note" style="margin-top:26px;text-align:center">🪿 闲鹅 · 校园二手闲置平台 — 湖北美院联合创作营课程项目 · Pitch 版<br>调研洞察 → 问题总结 → 头脑风暴 → 1.0 → 用户测试 → 迭代 → 4.0 ｜ 数据口径：项目组统计</p>
 </div></section>
 
 <div class="pptbar">
-  <span class="pn" id="pp-num">1 / 20</span>
+  <span class="pn" id="pp-num">1 / 8</span>
   <span class="dots" id="pp-dots"></span>
 </div>
 <span class="pp-hint">点击页面翻页 · ← → ↑ ↓ / 空格 / 滑动</span>
