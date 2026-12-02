@@ -299,12 +299,15 @@ details .dbody{padding:0 16px 16px;font-size:.78rem;color:#4A5063}
 .how .mock{margin:0;background:transparent;border:0;box-shadow:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .how .mock img{width:min(310px,100%);height:auto;display:block;border-radius:30px;filter:drop-shadow(0 24px 42px rgba(21,23,28,.24))}
 .how .mock figcaption{font-size:.72rem;color:var(--mut);margin-top:12px;text-align:center}
-.how .mock.duo{position:relative}
-.how .mock.duo img.main{width:min(290px,92%)}
-.how .mock.duo img.sub{position:absolute;right:-14px;bottom:36px;width:43%;border:4px solid #fff;border-radius:24px;box-shadow:0 16px 34px rgba(21,23,28,.26)}
+.how .mock.pair{flex-direction:row;gap:10px;align-items:center}
+.how .mock.pair img{width:calc(50% - 5px);border-radius:26px;filter:drop-shadow(0 16px 30px rgba(21,23,28,.2))}
 .videoslot.phone.intro{margin:22px auto 0;padding:9px;border-radius:38px;background:linear-gradient(160deg,#3A3E46,#16181D)}
 .videoslot.phone.intro::before{width:90px;height:16px;top:9px;border-radius:0 0 12px 12px}
 .videoslot.phone.intro video{height:min(64vh,616px);width:auto;border-radius:30px}
+.videoslot.phone.step{margin:0;padding:8px;border-radius:34px;background:linear-gradient(160deg,#3A3E46,#16181D)}
+.videoslot.phone.step::before{width:78px;height:14px;top:8px;border-radius:0 0 12px 12px}
+.videoslot.phone.step video{height:min(52vh,500px);width:auto;border-radius:28px}
+.videoslot.phone.flow video{height:min(60vh,580px)}
 .bg-head{position:relative;top:-28px}
 .route{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .route span{background:#fff;border:1px solid var(--line);border-left:4px solid var(--or);border-radius:12px;padding:10px 14px;font-size:.78rem;font-weight:800;color:#7A4A20}
@@ -416,7 +419,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
 
 <nav><div class="wrap">
   <span class="lg"><img class="lgico" src="assets/design/app-icon.jpg" alt="闲鹅图标">闲鹅</span>
-  <a href="#" data-goto="0">封面</a><a href="#" data-goto="1">背景</a><a href="#" data-goto="2">逛闲置</a><a href="#" data-goto="3">看详情</a><a href="#" data-goto="4">下单</a><a href="#" data-goto="5">发闲置</a><a href="#" data-goto="6">消息</a><a href="#" data-goto="7">我的</a><a href="#" data-goto="8">结尾</a>
+  <a href="#" data-goto="0">封面</a><a href="#" data-goto="1">背景</a><a href="#" data-goto="2">首页</a><a href="#" data-goto="3">出收闲置</a><a href="#" data-goto="4">看定价</a><a href="#" data-goto="5">聊天</a><a href="#" data-goto="6">订单</a><a href="#" data-goto="7">我的</a><a href="#" data-goto="8">流程</a><a href="#" data-goto="9">结尾</a>
   <a class="cta" href="https://quanbo1.github.io/campus-trade-ui-app/?v=5.63&amp;lang=zh" target="_blank">在线体验 →</a>
 </div></nav>
 
@@ -468,101 +471,109 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
 <section id="browse" class="slide" style="background:#fff"><div class="wrap">
   <div class="kick">02 · 买家操作 · 逛</div>
   <h2>首页「闲置小市集」：<span class="g">打开就能刷</span></h2>
-  <p class="lede">进入 App 就是同学挂出来的闲置，不用翻群聊就能慢慢刷。</p>
+  <p class="lede">搜索栏、分类入口、推荐 / 最新发布 / 热门商品和筛选按钮都在首页，同学挂出的闲置一打开就能看到。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/pm-6.png" alt="闲鹅首页闲置小市集：搜索栏、推荐排序、分类入口、筛选按钮与商品卡片"><figcaption>首页 · 闲置小市集</figcaption></figure>
+    <figure class="mock pair"><img src="assets/app/s-home.png" alt="闲鹅首页闲置小市集：搜索栏、分类入口、推荐排序与商品卡片"><img src="assets/app/s-home-filter.png" alt="闲鹅筛选面板：闲置类型、交易方式、商品分类、价格区间与成色"><figcaption>首页商品流 / 筛选面板</figcaption></figure>
     <ol class="steps">
-      <li class="step"><span class="no">1</span><div><b>先看顶部搜索栏</b><p>想找什么直接搜，比如「教材」「台灯」「球拍」，跳到同学挂出的对应闲置。</p></div></li>
-      <li class="step"><span class="no">2</span><div><b>再切分类和排序</b><p><span class="key">推荐</span><span class="key">最新发布</span><span class="key">热门商品</span>三种看货顺序；下面还有教材书籍、电子数码、绘画文体、服饰鞋包、宿舍好物、二次元周边等分类。</p></div></li>
-      <li class="step"><span class="no">3</span><div><b>用筛选按钮收窄范围</b><p>点右上角「筛选」，按分类 / 价格把商品卡片收窄到你想看的那几件。</p></div></li>
-      <li class="step"><span class="no">4</span><div><b>点商品卡片进详情</b><p>卡片上直接有实拍图、标题、价格和成色，看中哪件就点进去。</p></div></li>
+      <li class="step"><span class="no">1</span><div><b>顶部搜索与分类</b><p>搜索栏直接搜「教材」「台灯」；下面有教材书籍、电子数码、绘画文体、服饰鞋包、宿舍好物、二次元周边等分类。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>切换排序与筛选</b><p><span class="key">推荐</span><span class="key">最新发布</span><span class="key">热门商品</span>三种顺序；点「筛选」还能按出 / 收闲置、交易方式、价格区间、成色多选，点一下选中，再点取消。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>商品卡片直接看</b><p>卡片上直接显示实物图、标题、价格和成色，看中哪件就点进详情。</p></div></li>
     </ol>
   </div>
 </div></section>
 
-<!-- 03 看商品详情并下单 -->
-<section id="detail" class="slide"><div class="wrap">
-  <div class="kick">03 · 买家操作 · 买</div>
-  <h2>看商品详情，<span class="g">聊好就下单</span></h2>
-  <p class="lede">从商品页判断值不值，再决定收藏、联系卖家还是直接下单。</p>
+<!-- 03 出收闲置 -->
+<section id="publish" class="slide"><div class="wrap">
+  <div class="kick">03 · 发布操作 · 卖 / 收</div>
+  <h2>出收闲置：<span class="g">拍张照就发布</span></h2>
+  <p class="lede">底部「＋」进入发布，选出售或求购，AI 识别自动生成描述，几十秒就能挂上首页。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/pm-5.png" alt="闲鹅商品详情页：价格、成色、发布时间、收藏、联系卖家与立即下单按钮"><figcaption>商品详情 · 看信息 / 收藏 / 联系卖家 / 下单</figcaption></figure>
+    <figure class="mock"><div class="videoslot phone step"><video autoplay muted loop playsinline preload="metadata" src="assets/demo/2.mp4"></video></div><figcaption>发布闲置 · 操作动图</figcaption></figure>
     <ol class="steps">
-      <li class="step"><span class="no">1</span><div><b>先看关键信息</b><p>价格、成色、发布时间、交易方式都写在图片下面；往上滑看实拍图，确认物品状态。</p></div></li>
-      <li class="step"><span class="no">2</span><div><b>喜欢就收藏</b><p>点左下角「收藏」，回头在「我的 → 收藏」里能直接找到，不用再翻首页。</p></div></li>
-      <li class="step"><span class="no">3</span><div><b>点「联系卖家」聊细节</b><p>进入站内消息问成色、问能不能小刀，顺便约好校内交易地点。</p></div></li>
-      <li class="step"><span class="no">4</span><div><b>谈妥后点「立即下单」</b><p>按页面提示完成下单，约定地点当面验货，再完成交易。</p></div></li>
+      <li class="step"><span class="no">1</span><div><b>选「出闲置」或「收闲置」</b><p>卖东西就出闲置，想要某件物品就发求购帖。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>上传照片，AI 自动生成描述</b><p>拍照或从相册选图，AI 识别物品并生成标题、描述和标签，不满意可以手动改。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>填价格 / 库存 / 成色 / 议价</b><p>写清价格、库存件数、成色，选是否接受议价，再定自提或送货方式。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>点发布</b><p>商品进入首页小市集；卖出一件库存自动减一，减到 0 自动下架。</p></div></li>
     </ol>
   </div>
 </div></section>
 
-<!-- 04 确认下单 -->
-<section id="checkout" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">04 · 买家操作 · 下单</div>
-  <h2>确认下单：<span class="g">自提面交，价格清楚</span></h2>
-  <p class="lede">谈妥后弹出确认面板，核对价格和取货方式，再点确认下单。</p>
+<!-- 04 看定价与闲置 -->
+<section id="detail" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">04 · 买家操作 · 看</div>
+  <h2>看别人的定价与闲置：<span class="g">值不值一眼判断</span></h2>
+  <p class="lede">从商品页看清成色和价格，再看确认弹窗核对取货方式与合计金额。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/screen-order-confirm.png" alt="闲鹅确认下单弹窗：自提面交、食堂取货、合计价格与确认下单按钮"><figcaption>确认下单 · 自提面交 / 食堂</figcaption></figure>
+    <figure class="mock pair"><img src="assets/app/s-detail.png" alt="闲鹅商品详情：价格、成色、库存、浏览收藏数与立即下单"><img src="assets/app/s-detail-confirm.png" alt="闲鹅确认下单弹窗：卖家库存、取货方式、商品价格与合计"><figcaption>商品详情 / 确认下单</figcaption></figure>
     <ol class="steps">
-      <li class="step"><span class="no">1</span><div><b>核对商品与价格</b><p>确认教材的成色、价格和「实收库存 1 件」，避免买错。</p></div></li>
-      <li class="step"><span class="no">2</span><div><b>选校内交付方式</b><p>默认「自提面交」，在食堂等校内地点当面验货；也可选送货上门。</p></div></li>
-      <li class="step"><span class="no">3</span><div><b>看清合计金额</b><p>商品价格加配送费直接显示在「合计」，校内自提没有额外手续费。</p></div></li>
-      <li class="step"><span class="no">4</span><div><b>点「确认下单」</b><p>订单生成后，在「我的订单」里就能跟着交易进度走。</p></div></li>
+      <li class="step"><span class="no">1</span><div><b>看商品关键信息</b><p>价格、成色、发布时间、库存、浏览和收藏数都写在实拍图下面，往上滑确认物品状态。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>参考同校定价</b><p>看「可小刀」标签和首页同类的挂价，判断这件值不值，再决定要不要问价。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>收藏或联系卖家</b><p>点左下角收藏，或点「联系卖家」问能否送货、能不能便宜一点。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>点「立即下单」</b><p>在确认弹窗里核对库存、自提面交或送货地址，看清合计金额后确认下单。</p></div></li>
     </ol>
   </div>
 </div></section>
 
-<!-- 05 发布闲置 -->
-<section id="publish" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">05 · 卖家操作 · 卖</div>
-  <h2>发布闲置：<span class="g">拍张照就挂出去</span></h2>
-  <p class="lede">从底部中间的「＋」进入发布页，四步把东西挂上首页。</p>
-  <div class="how rv">
-    <figure class="mock"><img src="assets/app/screen-ai-publish.png" alt="闲鹅发布闲置页：出闲置、上传照片、AI识别自动生成描述、闲赚推荐价、库存与成色"><figcaption>发布闲置 · AI 识别自动生成描述</figcaption></figure>
-    <ol class="steps">
-      <li class="step"><span class="no">1</span><div><b>选出售 / 求购</b><p>先点「出闲置（卖东西）」或「收闲置（求购）」，决定这条帖子是卖还是收。</p></div></li>
-      <li class="step"><span class="no">2</span><div><b>上传照片，AI 自动生成描述</b><p>拍照或从相册选图，AI 自动识别物品并生成标题和描述，不满意可以手动改。</p></div></li>
-      <li class="step"><span class="no">3</span><div><b>填价格 / 库存 / 成色 / 议价</b><p>写清价格和库存件数，选全新 / 九成新 / 八成新 / 有瑕疵，再选接受小刀或不接受议价。</p></div></li>
-      <li class="step"><span class="no">4</span><div><b>点「发布闲置」</b><p>商品立刻进首页；卖出一件库存自动减一，减到 0 自动下架。</p></div></li>
-    </ol>
-  </div>
-</div></section>
-
-<!-- 06 消息聊天 -->
+<!-- 05 与卖家聊天 -->
 <section id="chat" class="slide"><div class="wrap">
-  <div class="kick">06 · 买卖双方 · 聊</div>
-  <h2>消息聊天：<span class="g">校内聊，校内约</span></h2>
-  <p class="lede">买卖双方不用跳到别的软件，在 App 里就能把交易地点定下来。</p>
+  <div class="kick">05 · 买卖双方 · 聊</div>
+  <h2>与卖家聊天：<span class="g">校内聊，校内约</span></h2>
+  <p class="lede">消息列表和会话页都在 App 里，谈价、问成色、约地点不用跳到别的软件。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/pm-3.png" alt="闲鹅消息列表页：买卖双方会话按时间排列，底部导航含消息入口"><figcaption>消息列表 · 会话按时间排列</figcaption></figure>
+    <figure class="mock pair"><img src="assets/app/s-chat.png" alt="闲鹅聊天会话页：与卖家聊成色、还价、约面交地点和快捷语"><img src="assets/app/s-chat-list.png" alt="闲鹅消息列表页：会话、最后一条消息、时间与底部导航"><figcaption>聊天会话 / 消息列表</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>底部「消息」进入列表</b><p>每个会话显示对方昵称、最后一条消息和时间，未读一眼可见。</p></div></li>
-      <li class="step"><span class="no">2</span><div><b>点开会话直接聊</b><p>问成色、谈价格，发图片或表情都在这条会话里，沟通记录留得住。</p></div></li>
-      <li class="step"><span class="no">3</span><div><b>确认校内交易地点</b><p>聊好后把地点定在东门驿站、宿舍楼下等校内位置，双方按时面交。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>点开会话聊细节</b><p>问成色、还价、约好校内面交地点，聊天记录都留在这条会话里。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>用快捷语和表情包</b><p>「这个还在吗」「能便宜一点吗」一点就发，配上闲鹅表情包回复更快。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>看订单进度</b><p>聊妥后从会话顶部点「查看订单进度」，直接跟到交易状态。</p></div></li>
     </ol>
   </div>
 </div></section>
 
-<!-- 07 个人中心 -->
-<section id="me" class="slide" style="background:#fff"><div class="wrap">
-  <div class="kick">07 · 个人中心 · 管</div>
-  <h2>我的：<span class="g">交易数据一眼看清</span></h2>
-  <p class="lede">底部「我的」进入，订单、收藏、浏览记录和交易数据都集中在这里。</p>
+<!-- 06 查看订单与付款 -->
+<section id="order" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">06 · 交易流程 · 付</div>
+  <h2>查看订单与付款：<span class="g">担保交易更放心</span></h2>
+  <p class="lede">订单详情把地点、金额和四步进度写清楚，验货后再扫码付款。</p>
   <div class="how rv">
-    <figure class="mock"><img src="assets/app/screen-order-progress.png" alt="闲鹅订单详情页：已下单、担保交易中、自提面交地点与四步交易进度"><figcaption>我的订单 · 担保交易 / 面交进度</figcaption></figure>
+    <figure class="mock pair"><img src="assets/app/s-order.png" alt="闲鹅订单详情：交易状态、面交地点、合计金额与四步交易进度"><img src="assets/app/s-order-pay.png" alt="闲鹅卖家收款码弹窗：支付宝与微信收款码"><figcaption>订单详情 / 扫码付款</figcaption></figure>
+    <ol class="steps">
+      <li class="step"><span class="no">1</span><div><b>看订单详情</b><p>交易状态、商品、交易方式、面交地点和合计金额都集中在一页。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>跟四步交易进度</b><p>已下单 → 确认面交地点 → 买卖双方现场验货 → 买家支付、交易完成。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>点「查看卖家收款码」</b><p>验货满意后弹出支付宝 / 微信收款码，扫码付款并告知卖家。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>评价本次交易</b><p>付款完成后回到订单详情，点「评价本次交易」结束整笔交易。</p></div></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 07 个人页面 -->
+<section id="me" class="slide"><div class="wrap">
+  <div class="kick">07 · 个人中心 · 管</div>
+  <h2>个人页面：<span class="g">订单与收款码都在</span></h2>
+  <p class="lede">底部「我的」进入，交易数据、订单、收藏、浏览记录和自己的收款码都集中在这里。</p>
+  <div class="how rv">
+    <figure class="mock pair"><img src="assets/app/s-me.png" alt="闲鹅我的页面：发布/卖出/买入数据、我的订单、收藏、浏览记录与二维码入口"><img src="assets/app/s-me-qr.png" alt="闲鹅我的收款码弹窗：上传支付宝与微信收款码"><figcaption>我的 / 我的收款码</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>看顶部数据</b><p>发布、卖出、买入件数直接显示，知道自己挂了多少、成交多少。</p></div></li>
-      <li class="step"><span class="no">2</span><div><b>我的订单</b><p>点进去看进行中的订单和交易状态，跟着流程完成面交。</p></div></li>
-      <li class="step"><span class="no">3</span><div><b>收藏 / 浏览记录</b><p>之前点过收藏或看过的物品，从这里能快速找回来。</p></div></li>
-      <li class="step"><span class="no">4</span><div><b>其他入口</b><p>客服反馈、收款二维码、退出登录都在同一页。</p></div></li>
+      <li class="step"><span class="no">2</span><div><b>我的订单 / 收藏 / 浏览记录</b><p>进行中的订单、点过收藏的宝贝和看过的内容，都从这里找回来。</p></div></li>
+      <li class="step"><span class="no">3</span><div><b>我的二维码</b><p>点进去上传支付宝和微信收款码，保存后买家验货完就能扫码付款。</p></div></li>
+      <li class="step"><span class="no">4</span><div><b>其他入口</b><p>客服反馈、退出登录也都在同一页。</p></div></li>
     </ol>
   </div>
 </div></section>
 
-<!-- 08 结尾 -->
+<!-- 08 完整操作流程 -->
+<section id="flow" class="slide" style="background:#fff"><div class="wrap">
+  <div class="kick">08 · 完整演示</div>
+  <h2>完整操作流程：<span class="g">一遍看懂</span></h2>
+  <p class="lede">从逛闲置、发布、聊天到下单付款，跟着视频完整走一遍。</p>
+  <div style="display:flex;justify-content:center" class="rv"><div class="videoslot phone flow"><video controls autoplay muted loop playsinline preload="metadata" src="assets/demo/flow.mp4"></video></div></div>
+</div></section>
+
+<!-- 09 结尾 -->
 <section id="end" class="slide dark"><div class="wrap">
   <div class="end rv">
-    <div class="kick">08 · 闲鹅</div>
+    <div class="kick">09 · 闲鹅</div>
     <div class="ps">
       <div class="k2">WHY XIAN'E</div>
       <h3>闲鹅让校园闲置从「堆在宿舍」变成「同学手里正在用的东西」——逛、买、卖、聊，都在同一个校内平台里完成。</h3>
@@ -572,7 +583,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
 </div></section>
 
 <div class="pptbar">
-  <span class="pn" id="pp-num">1 / 9</span>
+  <span class="pn" id="pp-num">1 / 10</span>
   <span class="dots" id="pp-dots"></span>
 </div>
 <span class="pp-hint">点击页面翻页 · ← → ↑ ↓ / 空格 / 滑动</span>
