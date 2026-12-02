@@ -301,7 +301,8 @@ details .dbody{padding:0 16px 16px;font-size:.78rem;color:#4A5063}
 .how .mock img{width:min(310px,100%);height:auto;display:block;border:11px solid #14161B;border-radius:42px;background:#14161B;box-shadow:inset 0 0 0 2px rgba(255,255,255,.16),0 24px 44px rgba(21,23,28,.28);filter:drop-shadow(0 16px 28px rgba(21,23,28,.18))}
 .how .mock figcaption{font-size:.72rem;color:var(--mut);margin-top:12px;text-align:center}
 .how .mock.pair{flex-direction:row;gap:14px;align-items:center}
-.how .mock.pair img{height:min(52vh,500px);width:auto;display:block;border:8px solid #14161B;border-radius:34px;background:#14161B;box-shadow:inset 0 0 0 2px rgba(255,255,255,.1),0 18px 38px rgba(21,23,28,.3);filter:drop-shadow(0 14px 26px rgba(21,23,28,.16))}
+.how .mock.pair .device{padding:8px;border-radius:34px;background:linear-gradient(160deg,#3A3E46,#16181D);box-shadow:0 18px 38px rgba(21,23,28,.3)}
+.how .mock.pair .device img{height:min(52vh,500px);width:auto;display:block;border:0;border-radius:28px;background:#fff;box-shadow:none;filter:none}
 .videoslot.phone.intro{margin:22px auto 0;padding:9px;border-radius:38px;background:linear-gradient(160deg,#3A3E46,#16181D)}
 .videoslot.phone.intro::before{width:90px;height:16px;top:9px;border-radius:0 0 12px 12px}
 .videoslot.phone.intro video{height:min(64vh,616px);width:auto;border-radius:30px}
@@ -475,7 +476,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>首页「闲置小市集」：<span class="g">打开就能刷</span></h2>
   <p class="lede">搜索栏、分类入口、推荐 / 最新发布 / 热门商品和筛选按钮都在首页，同学挂出的闲置一打开就能看到。</p>
   <div class="how wide rv">
-    <figure class="mock pair"><img src="assets/app/s-home.png" alt="闲鹅首页闲置小市集：搜索栏、分类入口、推荐排序与商品卡片"><img src="assets/app/s-home-filter.png" alt="闲鹅筛选面板：闲置类型、交易方式、商品分类、价格区间与成色"><figcaption>首页商品流 / 筛选面板</figcaption></figure>
+    <figure class="mock pair"><div class="device"><img src="assets/app/s-home.png" alt="闲鹅首页闲置小市集：搜索栏、分类入口、推荐排序与商品卡片"></div><div class="device"><img src="assets/app/s-home-filter.png" alt="闲鹅筛选面板：闲置类型、交易方式、商品分类、价格区间与成色"></div><figcaption>首页商品流 / 筛选面板</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>顶部搜索与分类</b><p>搜索栏直接搜「教材」「台灯」；下面有教材书籍、电子数码、绘画文体、服饰鞋包、宿舍好物、二次元周边等分类。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>切换排序与筛选</b><p><span class="key">推荐</span><span class="key">最新发布</span><span class="key">热门商品</span>三种顺序；点「筛选」还能按出 / 收闲置、交易方式、价格区间、成色多选，点一下选中，再点取消。</p></div></li>
@@ -506,7 +507,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>看别人的定价与闲置：<span class="g">值不值一眼判断</span></h2>
   <p class="lede">从商品页看清成色和价格，再看确认弹窗核对取货方式与合计金额。</p>
   <div class="how wide rv">
-    <figure class="mock pair"><img src="assets/app/s-detail.png" alt="闲鹅商品详情：价格、成色、库存、浏览收藏数与立即下单"><img src="assets/app/s-detail-confirm.png" alt="闲鹅确认下单弹窗：卖家库存、取货方式、商品价格与合计"><figcaption>商品详情 / 确认下单</figcaption></figure>
+    <figure class="mock pair"><div class="device"><img src="assets/app/s-detail.png" alt="闲鹅商品详情：价格、成色、库存、浏览收藏数与立即下单"></div><div class="device"><img src="assets/app/s-detail-confirm.png" alt="闲鹅确认下单弹窗：卖家库存、取货方式、商品价格与合计"></div><figcaption>商品详情 / 确认下单</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>看商品关键信息</b><p>价格、成色、发布时间、库存、浏览和收藏数都写在实拍图下面，往上滑确认物品状态。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>参考同校定价</b><p>看「可小刀」标签和首页同类的挂价，判断这件值不值，再决定要不要问价。</p></div></li>
@@ -522,7 +523,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>与卖家聊天：<span class="g">校内聊，校内约</span></h2>
   <p class="lede">消息列表和会话页都在 App 里，谈价、问成色、约地点不用跳到别的软件。</p>
   <div class="how wide rv">
-    <figure class="mock pair"><img src="assets/app/s-chat.png" alt="闲鹅聊天会话页：与卖家聊成色、还价、约面交地点和快捷语"><img src="assets/app/s-chat-list.png" alt="闲鹅消息列表页：会话、最后一条消息、时间与底部导航"><figcaption>聊天会话 / 消息列表</figcaption></figure>
+    <figure class="mock pair"><div class="device"><img src="assets/app/s-chat.png" alt="闲鹅聊天会话页：与卖家聊成色、还价、约面交地点和快捷语"></div><div class="device"><img src="assets/app/s-chat-list.png" alt="闲鹅消息列表页：会话、最后一条消息、时间与底部导航"></div><figcaption>聊天会话 / 消息列表</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>底部「消息」进入列表</b><p>每个会话显示对方昵称、最后一条消息和时间，未读一眼可见。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>点开会话聊细节</b><p>问成色、还价、约好校内面交地点，聊天记录都留在这条会话里。</p></div></li>
@@ -538,7 +539,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>查看订单与付款：<span class="g">担保交易更放心</span></h2>
   <p class="lede">订单详情把地点、金额和四步进度写清楚，验货后再扫码付款。</p>
   <div class="how wide rv">
-    <figure class="mock pair"><img src="assets/app/s-order.png" alt="闲鹅订单详情：交易状态、面交地点、合计金额与四步交易进度"><img src="assets/app/s-order-pay.png" alt="闲鹅卖家收款码弹窗：支付宝与微信收款码"><figcaption>订单详情 / 扫码付款</figcaption></figure>
+    <figure class="mock pair"><div class="device"><img src="assets/app/s-order.png" alt="闲鹅订单详情：交易状态、面交地点、合计金额与四步交易进度"></div><div class="device"><img src="assets/app/s-order-pay.png" alt="闲鹅卖家收款码弹窗：支付宝与微信收款码"></div><figcaption>订单详情 / 扫码付款</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>看订单详情</b><p>交易状态、商品、交易方式、面交地点和合计金额都集中在一页。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>跟四步交易进度</b><p>已下单 → 确认面交地点 → 买卖双方现场验货 → 买家支付、交易完成。</p></div></li>
@@ -554,7 +555,7 @@ footer{border-top:1px solid var(--line);padding:26px 0;font-size:.66rem;color:va
   <h2>个人页面：<span class="g">订单与收款码都在</span></h2>
   <p class="lede">底部「我的」进入，交易数据、订单、收藏、浏览记录和自己的收款码都集中在这里。</p>
   <div class="how wide rv">
-    <figure class="mock pair"><img src="assets/app/s-me.png" alt="闲鹅我的页面：发布/卖出/买入数据、我的订单、收藏、浏览记录与二维码入口"><img src="assets/app/s-me-qr.png" alt="闲鹅我的收款码弹窗：上传支付宝与微信收款码"><figcaption>我的 / 我的收款码</figcaption></figure>
+    <figure class="mock pair"><div class="device"><img src="assets/app/s-me.png" alt="闲鹅我的页面：发布/卖出/买入数据、我的订单、收藏、浏览记录与二维码入口"></div><div class="device"><img src="assets/app/s-me-qr.png" alt="闲鹅我的收款码弹窗：上传支付宝与微信收款码"></div><figcaption>我的 / 我的收款码</figcaption></figure>
     <ol class="steps">
       <li class="step"><span class="no">1</span><div><b>看顶部数据</b><p>发布、卖出、买入件数直接显示，知道自己挂了多少、成交多少。</p></div></li>
       <li class="step"><span class="no">2</span><div><b>我的订单 / 收藏 / 浏览记录</b><p>进行中的订单、点过收藏的宝贝和看过的内容，都从这里找回来。</p></div></li>
